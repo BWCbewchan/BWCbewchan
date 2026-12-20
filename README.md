@@ -27,4 +27,6 @@ I work with instructors to turn classroom problems into software. When students 
 
 ![ChatGPT, Copilot, Claude, Gemini, Python, GraphQL, Express and Git](gallery/tools.svg)
 
+![Days with GitHub contributions by month, snapshot of 21 Dec 2025 – 20 Dec 2026](gallery/activity.svg)
+
 [![Contact me about AI and automation roles](gallery/contact.svg)](mailto:baotran.060103@gmail.com)
